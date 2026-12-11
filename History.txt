@@ -1,0 +1,643 @@
+    1  mkdir v2-2
+    2  cd v2-2
+    3  git clone https://github.com/SDKELLY06/devopsProj
+    4  git switch -c TWO-V2
+    5  git branch
+    6  nano count2.py
+    7  ls
+    8  cd devopsProj/
+    9  git branch
+   10  git switch -c TWO-V2
+   11  nano count2.py
+   12  cd .. ..
+   13  cd .. 
+   14  cd v1-2
+   15  cd devopsProj/
+   16  git switch -c TWO-V1
+   17  nano count2.py
+   18  git add count2.py 
+   19  git commit -m "V1 count2.py"
+   20  git push -u origin TWO-V2
+   21  git branch
+   22  git push -u origin TWO-V1
+   23  cd ..
+   24  cd v2-2
+   25  cd devopsProj/
+   26  git add count2.py
+   27  git commit -m "V2 count2.py"
+   28  git push -u origin TWO-V2
+   29  gh auth login
+   30  gh auth status
+   31  cd ..
+   32  gh auth status
+   33  git init
+   34  touch README.md
+   35  ls
+   36  rm README.md
+   37  mkdir Devops_TerminalREP
+   38  dc Devops_TerminalREP/
+   39  cd Devops_TerminalREP/
+   40  touch README.md
+   41  git init
+   42  git add README.md 
+   43  git commit -m "Making README"
+   44  git remote add origin git@github.com:SDKELLY06/Devops_TerminalREP.git
+   45  git push -u origin master
+   46  gh repo create Devops_TerminalREP
+   47  gh repo create Devops_TerminalREP --public
+   48  git add README.md 
+   49  git commit -m "Making README"
+   50  git remote add origin git@github.com:SDKELLY06/Devops_TerminalREP.git
+   51  git push -u origin master
+   52  gh api   --method PUT   -H "Accept: application/vnd.github+json"   -H "X-GitHub-Api-Version: 2022-11-28"   /repos/SDKELLY06/Devops_TerminalREP/collaborators/X00221555   -f permission='triage' 
+   53  gh api   --method PUT   -H "Accept: application/vnd.github+json"   -H "X-GitHub-Api-Version: 2022-11-28"   /repos/SDKELLY06/https://github.com/SDKELLY06/Devops_TerminalREP/collaborators/X00221555   -f permission='triage' 
+   54  gh api   --method PUT   -H "Accept: application/vnd.github+json"   -H "X-GitHub-Api-Version: 2022-11-28"   /repos/SDKELLY06/Devops_TerminalREP/collaborators/X00221555   -f permission='push'
+   55  gh api   --method PUT   -H "Accept: application/vnd.github+json"   -H "X-GitHub-Api-Version: 2022-11-28"   /repos/SDKELLY06/Devops_TerminalREP/collaborators/seankellystudent   -f permission='push'
+   56  gh api repos/{SDKELLY06}/{Devops_TerminalREP}/invitations --jq
+   57  gh api repos/{SDKELLY06}/{Devops_TerminalREP}/invitations --jq '.[] | select(.invitee.login == "seankellystudent")'
+   58  gh api repos/SDKELLY06/Devops_TerminalREP/invitations --jq '.[] | select(.invitee.login == "seankellystudent")'
+   59  $ curl -u 'SDKELLY06' -X DELETE -d '' https://api.github.com/repos/SDKELLY06/Devops_TerminalREP/collaborators/seankellystudent
+   60  gh api --method DELETE /repos/SDKELLY06/Devops_TerminalREP/collaborators/seankellystudent
+   61  gh api /repos/SDKELLY06/Devops_TerminalREP/collaborators --jq '.[].login'
+   62  gh issue create
+   63  git branch
+   64  git switch -c Q12345
+   65  touch q1 q2 q3 q4 q5
+   66  ls
+   67  nano q1
+   68  nano q2 
+   69  nano q3 
+   70  nano q4 
+   71  nano q5 
+   72  git pull .
+   73  git add q1 q2 q3 q4 q5 
+   74  git commit -m "Answers to Q1-5"
+   75  git push -u origin master
+   76  git push .
+   77  git push -u origin main
+   78  git push -u origin master main
+   79  git push -u origin Q12345 
+   80  gh pr create --title "Moving Q12345 to Main" --body "I need to merge the two branches immediately!"
+   81  gh pr merge Q12345 --repo SDKELLY06/Devops_TerminalREP --merge
+   82  git branch
+   83  git checkout main
+   84  git branch checkout main
+   85  git branch checkout master
+   86  bit branch
+   87  git branch
+   88  git branch master
+   89  git switch master
+   90  touch q7 q8
+   91  nano q7 
+   92  nano q8 
+   93  git pull .
+   94  git add q7 q8
+   95  git commit -m "Answers 7 + 8"
+   96  git push -u origin master
+   97  git pull origin main
+   98  git pull origin master
+   99  git push -u origin master
+  100  git pull --no-rebase origin master
+  101  git push -u origin master
+  102  ls
+  103  cd Devops_TerminalREP/
+  104  ls
+  105  cat .
+  106  cat q1
+  107  cat q2
+  108  cat q3
+  109  cat q4
+  110  cat q4 q5
+  111  cat q5
+  112  nano q5 
+  113  cd ..
+  114  mkdir CA1
+  115  cd CA1/
+  116  git clone https://github.com/pearse1104/X00221555
+  117  ls
+  118  cd x0022155
+  119  cd x00221555
+  120  cd X00221555/
+  121  ls
+  122  cd ..
+  123  rmdir CA1/
+  124  rm -rf CA1/
+  125  ls
+  126  git auth login
+  127  git==h auth login
+  128  ls
+  129  cat ~/.ssh/id_ed25519.pub
+  130  clea
+  131  clear
+  132  mkdir CA1
+  133  cd CA1/
+  134  git clone https://github.com/pearse1104/X00221555
+  135  ls
+  136  cd X00221555/
+  137  ls
+  138  cd ..
+  139  mkdir devops_CA1
+  140  cd devops_CA1/
+  141  git clone https://github.com/pearse1104/CA1-MONDAY
+  142  ls
+  143  cd CA1-MONDAY/
+  144  ls
+  145  bash runme.txt 
+  146  cat me.txt 
+  147  ls
+  148  gh repo create devopsCA1 --public
+  149  git add .
+  150  git commit -m "adding files"
+  151  git push -u origin main
+  152  ls
+  153  cd ..
+  154  ls
+  155  git clone https://github.com/SDKELLY06/devopsCA1
+  156  ls
+  157  cd devopsCA1/
+  158  git clone https://github.com/pearse1104/CA1-MONDAY
+  159  git add .
+  160  git commit -m "adding files"
+  161  git push -u origin main
+  162  git remote add origin CA1-MONDAY/
+  163  ls
+  164  rm -r CA1-MONDAY/
+  165  rmdir - CA1-MONDAY/
+  166  cd ..
+  167  cd .. 
+  168  cd devops_CA1/
+  169  ls
+  170  mkdir devopsCA1_X00221555
+  171  gh repo create devopsCA1_X00221555 --public
+  172  cd devopsCA1_X00221555/
+  173  git remote add origin CA1-MONDAY/
+  174  git commit -m "adding files"
+  175  git remote add origin CA1-MONDAY/
+  176  ls
+  177  git push .
+  178  cd ..
+  179  ls
+  180  git clone https://github.com/pearse1104/CA1-MONDAY
+  181  ls
+  182  cd CA1-MONDAY/
+  183  ls
+  184  basg runme.sh
+  185  bash runme.txt 
+  186  ls
+  187  cd ..
+  188  ls
+  189  gh repo create DevopsCA1_X00221555 --public
+  190  gh repo create CA1Devops_X00221555 --public
+  191  git remote add origin CA1-MONDAY/
+  192  ls
+  193  clear
+  194  ls
+  195  cd CA1-MONDAY/
+  196  ls
+  197  cd ..
+  198  ls
+  199  mkdir CA1-Devops
+  200  cd CA1-Devops/
+  201  ls
+  202  gh project create
+  203  gh project create https://github.com/pearse1104/X00221555 "Project1"
+  204  gh project create https://github.com/pearse1104/X00221555 project1
+  205  gh project create "project 1" https://github.com/pearse1104/X00221555 
+  206  gh project create project1 https://github.com/pearse1104/X00221555 
+  207  git clone https://github.com/pearse1104/X00221555/projects
+  208  git clone https://github.com/pearse1104/X00221555/
+  209  ls
+  210  cd X00221555
+  211  LS
+  212  ls
+  213  git switch -c ca1branch
+  214  git clone https://github.com/pearse1104/CA1-MONDAY
+  215  ls
+  216  cd CA1-MONDAY/
+  217  LS
+  218  l
+  219  bash runme.txt 
+  220  ls
+  221  cd ..
+  222  ls
+  223  git add .
+  224  git commit -m "branch add"
+  225  git push -u origin ca1branch 
+  226  ls
+  227  cd CA1-MONDAY/
+  228  ls
+  229  nano me.txt
+  230  git add .
+  231  git commit -m "name added"
+  232  git push -u origin ca1branch 
+  233  git branch 
+  234  git switch -c ca1-branch
+  235  git add .
+  236  git commit -m "name added"
+  237  git push -u origin ca1branch 
+  238  git branch
+  239  git push -u origin ca1branch 
+  240  git push -u origin main
+  241  git mv me.txt CA1-Devops/X00221555
+  242  ls
+  243  cd ..
+  244  cp CA1-MONDAY/
+  245  cp CA1-MONDAY/ X00221555
+  246  mv CA1-MONDAY/ X00221555
+  247  ls
+  248  cd X00221555/
+  249  ls
+  250  cat me.txt 
+  251  git add .
+  252  git commit -m "name added"
+  253  git push -u origin ca1branch 
+  254  git clone https://github.com/SDKELLY06/CA1Devops_X00221555
+  255  ls
+  256  cd CA1Devops_X00221555/
+  257  cd ..
+  258  mv CA1-MONDAY/ X00221555/CA1Devops_x00221555
+  259  mvme.txt  X00221555/CA1Devops_x00221555
+  260  mv me.txt  X00221555/CA1Devops_x00221555
+  261  cd CA1Devops_X00221555/
+  262  git remote add CA1_Monday/
+  263  git remote add https://github.com/pearse1104/CA1-MONDAY
+  264  git remote add origin https://github.com/pearse1104/CA1-MONDAY
+  265  ls
+  266  cd ..
+  267  ls
+  268  cd devops_CA1/
+  269  ls
+  270  cd ..
+  271  ls
+  272  cd CA1-MONDAY/
+  273  ls
+  274  git clone https://github.com/SDKELLY06/devopsCA1
+  275  git add .
+  276  git commit -m "adding files"
+  277  git push .
+  278  git push -u origin main
+  279  git add me.txt 
+  280  git commit 
+  281  git push -u origin main
+  282  cd ..
+  283  cd devops_CA1/
+  284  ls
+  285  git add .
+  286  git commit 
+  287  git push -u origin main
+  288  rmdir CA1-MONDAY/
+  289  ls
+  290  rm r CA1
+  291  rmdir r CA1
+  292  rm -r CA1
+  293  rm -rf CA1
+  294  rm -rf CA1-Devops/
+  295  rm -rf CA1-MONDAY/
+  296  cd devops
+  297  ls
+  298  mkdir week9
+  299  gh repo create lab9.Devops --public
+  300  gh label create
+  301  gh label create EPIC 
+  302  gh auth login
+  303  gh label create EPIC 
+  304  cd devops
+  305  ls
+  306  cd week9
+  307  ls
+  308  gh repo view
+  309  gh auth login
+  310  gh issue list --assignee @me
+  311  gh auth login
+  312  gh auth status
+  313  gh repo clone https://github.com/SDKELLY06/lab9/
+  314  git remote -v
+  315  gh issue list --assignee @me
+  316  ls
+  317  cd lab9
+  318  ls
+  319  gh issue list --assignee @me
+  320  nano validate-data.py
+  321  python3 validate-data.py
+  322  nano validate-data.py 
+  323  python3 validate-data.py
+  324  nano validate-data.py 
+  325  python3 validate-data.py
+  326  cat validate-data.py 
+  327  mkdir -p .github/workflows
+  328  cd .github/workflows/
+  329  nano basictests.yml
+  330  nano test1.txt
+  331  nano test2.txt
+  332  nano test1.txt
+  333  nano test2.txt
+  334  nano test3.txt
+  335  git add .
+  336  git commit -m "Added python yaml files"
+  337  git push
+  338  cd ..
+  339  ls
+  340  git add .
+  341  git commit -m ".py file"
+  342  git push
+  343  cd git
+  344  ls
+  345  cd ..
+  346  ls
+  347  cd lab9
+  348  ls
+  349  cd .git
+  350  ls
+  351  cd .github/workflows/
+  352  cd ..
+  353  cd .github/workflows/
+  354  ls
+  355  nano basictests.yml 
+  356  git add .
+  357  cd week9
+  358  ls
+  359  cd devops
+  360  cd lab9
+  361  ls
+  362  cd week9
+  363  cd lab9/
+  364  cd .github/workflows/
+  365  nano basictests.yml 
+  366  git add .
+  367  git commit -m 'attempting to fix yaml'
+  368  git push 
+  369  ls
+  370  mv test1.txt test2.txt test3.txt ../..
+  371  cd ../..
+  372  ls
+  373  git add .
+  374  git commit -m "test files should not be in github/workflows"
+  375  git push
+  376  cd .github/workflows/
+  377  nano basictests.yml 
+  378  cd ../..
+  379  cat validate-data.py 
+  380  nano validate-data.py 
+  381  cat validate-data.py 
+  382  git add .
+  383  git commit -m "input issue"
+  384  git push
+  385  ls
+  386  checkout -b test
+  387  git checkout -b test
+  388  nano validate-data.py 
+  389  cd github
+  390  cd .github/workflows/
+  391  ls
+  392  nano basictests.yml 
+  393  git add .
+  394  cd ../..
+  395  ls
+  396  git add . 
+  397  git commit -m '15 to 20'
+  398  git push
+  399  git push -u origin test
+  400  cd .github/workflows/
+  401  git add .
+  402  git commit -m 'Added test to push options'
+  403  git push -u origin test
+  404  nano basictests.yml 
+  405  cat basictests.yml 
+  406  history>history.txt
+  407  cat history.txt 
+  408  nano history.txt 
+  409  rm history.txt 
+  410  cd ../..
+  411  history>history.txt
+  412  nano history.txt 
+  413  rm history.txt 
+  414  nano history.txt
+  415  ls
+  416  touch lab9history.txt
+  417  nano lab9history.txt 
+  418  cat lab9history.txt 
+  419  nano lab9history.txt 
+  420  cat history.txt 
+  421  git add .
+  422  git commit -m "History added"
+  423  git push
+  424  git switch main
+  425  git pull origin main
+  426  git merge test
+  427  git push origin main
+  428  ls
+  429  mkdir practice
+  430  cd practice/
+  431  git init
+  432  ls
+  433  touch apple
+  434  nano apple
+  435  cat apple 
+  436  git branch
+  437  git checkout -b test
+  438  git branch
+  439  gh branch
+  440  ls
+  441  git checkout main
+  442  git checkout master
+  443  git checkout -b main
+  444  git branch
+  445  git add
+  446  git add .
+  447  git commit -m "Branch main - apple changes"
+  448  git push
+  449  git auth login
+  450  gh auth login
+  451  gh repo create
+  452  git push 
+  453  gh repo create
+  454  ls
+  455  cd practice/
+  456  nano pineapple
+  457  cat pineapple 
+  458  git branch
+  459  git checkout -b testing
+  460  git branch
+  461  nano pineapple 
+  462  cat pineapple 
+  463  git add .
+  464  git commit -m "Pineapples"
+  465  git push
+  466  git push -u origin test
+  467  git push -u origin testing
+  468  git branch main
+  469  git checkout main
+  470  git add .
+  471  git commit -m "Pineapple error"
+  472  git push
+  473  cat p
+  474  ls
+  475  nani pineapple
+  476  nano pineapple
+  477  git add .
+  478  git commit -m "Dirty pineapple"
+  479  git push
+  480  git merge testing 
+  481  git status
+  482  git checkout testing
+  483  nano pineapple 
+  484  git add .
+  485  git commit -m "Fix merging issue"
+  486  git merge testing
+  487  git push .
+  488  git merge testing
+  489  git branch
+  490  git push
+  491  git checkout testing 
+  492  git pull .
+  493  git pull
+  494  git add .
+  495  git push
+  496  git branch
+  497  git checkout main
+  498  git pull
+  499  git add .
+  500  git commit
+  501  ls
+  502  git config --global user.name SDKELLY06
+  503  git config --global user.email sdkelly06@gmail.com
+  504  gh auth login
+  505  ls
+  506  clear
+  507  ls
+  508  mkdir devops_CA2
+  509  gh repo clone pearse1104/devopsCA2q1
+  510  ls
+  511  rm -f devopsCA2q1/
+  512  rmdir -f devopsCA2q1/
+  513  rmdir -a devopsCA2q1/
+  514  rmdir  devopsCA2q1/
+  515  cd devops_CA2
+  516  gh repo clone pearse1104/devopsCA2q1
+  517  ls
+  518  cd devopsCA2q1/
+  519  ls
+  520  cd ..
+  521  git repo create DevOpsCA2q1
+  522  gh repo create DevOpsCA2q1 --public
+  523  ls
+  524  cd devopsCA2q1/
+  525  ls
+  526  cat cicd.yml 
+  527  ls
+  528  cd ..
+  529  cp cicd.yml devopsCA2q1/
+  530  cd devopsCA2q1/
+  531  cp cicd.yml devops_CA2
+  532  cp index.html devops_CA2 
+  533  ls
+  534  mv cicd.yml .github/workflows
+  535  git pull 
+  536  mkdir -p .github/workflows
+  537  cd
+  538  ls
+  539  cd devops_CA2/
+  540  ls
+  541  cd devopsCA2q1/
+  542  ls
+  543  mkdir -p .github/workflows
+  544  mv cicd.yml .github/workflows
+  545  ls
+  546  git add .
+  547  git commit -m "Github Actions"
+  548  git push -u origin main
+  549  cp cicd.yml devopsCA2
+  550  cp index.html devops_CA2 
+  551  ls
+  552  cd devops_CA2
+  553  cat devops_CA2 
+  554  git status
+  555  git merge 
+  556  cd ..
+  557  ls
+  558  git add .
+  559  git commit -m "Git actions"
+  560  git push -u origin main
+  561  ls
+  562  cd devopsCA2q1/
+  563  cp index.html devops_CA2 
+  564  cd ..
+  565  ls
+  566  cd devopsCA2q1/
+  567  ls
+  568  cat index.html 
+  569  cd ..
+  570  nano
+  571  ls
+  572  nano
+  573  ls
+  574  mkdir -p .github/workflows
+  575  mv cicd.yml .github/workflows
+  576  ls
+  577  git add .
+  578  git commit -m "github actions"
+  579  git push
+  580  git push -u origin main
+  581  git rm --cached devops_CA2/devopsCA2q1
+  582  git rm --cached devopsCA2q1/
+  583  git add .
+  584  git rm --cached devops_CA2/devopsCA2q1
+  585  git rm --cached devopsCA2q1/
+  586  git repo deleted devopsCA2q1/
+  587  gh repo deleted devopsCA2q1/
+  588  gh repo delete devopsCA2q1/
+  589  ls
+  590  git add index.html .github/workflows/
+  591  git commit -m "html + workflows"
+  592  git push -u origin main
+  593  git push origin main
+  594  git push ..
+  595  git push .
+  596  git push 
+  597  la
+  598  cd devopsCA2q1/
+  599  ls
+  600  mkdir -p .github/workflows
+  601  git add .
+  602  git commit -m "o"
+  603  git push
+  604  cd ..
+  605  ls
+  606  rmdir devopsCA2q1/
+  607  cd devopsCA2q1/
+  608  ls
+  609  rm devops_CA2 
+  610  rm index.html 
+  611  ls
+  612  cd ..
+  613  rmdir devopsCA2q1/
+  614  rmdir -X devopsCA2q1/
+  615  rmdir --help
+  616  rmdir -p devopsCA2q1/
+  617  rmdir -a devopsCA2q1/
+  618  rmdir -l devopsCA2q1/
+  619  ls
+  620  cd .github/
+  621  ls
+  622  cd workflows/
+  623  ls
+  624  cd ..
+  625  ls
+  626  cd ..
+  627  ls
+  628  git branch
+  629  git push -u master main
+  630  ls
+  631  cd devopsCA2q1/
+  632  git branch
+  633  cd ..
+  634  ls
+  635  gh repo create DevopsCA2-q1-Sean --public
+  636  ls
+  637  git add .
+  638  git rm --cached devopsCA2q1/devops_CA2 
+  639  git rm --cached devopsCA2q1/
+  640  git rm -f --cached devopsCA2q1/
+  641  git commit -m "push 1"
+  642  nano
+  643  history > History.txt
